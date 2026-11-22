@@ -2,6 +2,7 @@
 
 #include <cstring>
 
+#include "roo_display.h"
 #include "roo_display/color/color_modes.h"
 #include "roo_display/color/named.h"
 #include "roo_display/core/offscreen.h"

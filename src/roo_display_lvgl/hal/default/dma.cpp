@@ -2,6 +2,7 @@
 
 #include <cstdlib>
 
+#include "roo_display.h"
 #include "roo_display/hal/config.h"
 
 #if !defined(ESP_PLATFORM)
