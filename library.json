@@ -1,0 +1,33 @@
+{
+    "name": "roo_display_lvgl",
+    "description": "LVGL integration for roo_display display and touch devices and fonts.",
+    "keywords": [
+        "display",
+        "lvgl",
+        "touch",
+        "fonts"
+    ],
+    "authors": [
+        {
+            "name": "Dejwk",
+            "email": "dejwk.oss@gmail.com",
+            "maintainer": true
+        }
+    ],
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/dejwk/roo_display_lvgl"
+    },
+    "version": "1.0.1",
+    "homepage": "https://github.com/dejwk/roo_display_lvgl",
+    "frameworks": [
+        "*"
+    ],
+    "build": {
+        "srcDir": "src",
+        "srcFilter": "+<*> -<examples> -<benchmarks> -<doc> -<test>"
+    },
+    "dependencies": {
+        "dejwk/roo_display": ">=3.5.0"
+    }
+}
