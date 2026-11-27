@@ -5,6 +5,10 @@ import %workspace%/.roo_testing/bazelrc/common/asan.bazelrc
 import %workspace%/.roo_testing/bazelrc/esp32/base.bazelrc
 import %workspace%/.roo_testing/bazelrc/esp32/arduino.bazelrc
 
+# Use LVGL's built-in defaults in the ESP32 host build, which has no LVGL SDK config.
+build:roo_testing_esp32_base --copt=-DLV_KCONFIG_IGNORE
+build:roo_testing_esp32_base --copt=-DLV_CONF_SKIP
+
 # Bazelisk defaults configured commands to Arduino unless a frontend is selected.
 
 # Enable testing-specific code paths (e.g. tiny buffer sizes) only for bazel
